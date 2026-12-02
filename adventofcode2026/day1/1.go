@@ -1,26 +1,16 @@
-package main
+package adventofcode2026
 
 import (
 	"container/heap"
 	"fmt"
-	"os"
 	"strconv"
-	"strings"
+
+	"github.com/mertkayhan/Advent-of-Code-2026/common"
 )
 
 const (
-	FILENAME = "1.txt"
+	FILENAME = "adventofcode2026/day1/1.txt"
 )
-
-func readInput() ([]string, error) {
-	stream, err := os.ReadFile(FILENAME)
-	if err != nil {
-		return []string{}, fmt.Errorf("failed to open file: %w", err)
-	}
-	all := string(stream)
-	input := strings.Split(all, "\n")
-	return input, nil
-}
 
 type element struct {
 	key   int
@@ -73,7 +63,7 @@ func NewHeap(input []string, isMin bool) (*Heap, error) {
 }
 
 func part1() {
-	input, err := readInput()
+	input, err := common.ReadInput(FILENAME)
 	if err != nil {
 		panic(err)
 	}
@@ -93,7 +83,7 @@ func part1() {
 }
 
 func part2() {
-	input, err := readInput()
+	input, err := common.ReadInput(FILENAME)
 	if err != nil {
 		panic(err)
 	}
@@ -112,7 +102,7 @@ func part2() {
 	fmt.Println(result)
 }
 
-func main() {
+func RunDay1() {
 	part1()
 	part2()
 }
