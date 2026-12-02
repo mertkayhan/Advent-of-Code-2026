@@ -122,6 +122,6 @@ func part2() {
 }
 
 func RunDay2() {
-	// part1()
+	part1()
 	part2()
 }
