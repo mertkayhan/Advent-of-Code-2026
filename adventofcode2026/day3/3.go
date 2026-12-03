@@ -63,9 +63,7 @@ func part1() {
 	}
 }
 
-func RunDay3() {
-	// part1()
-
+func part2() {
 	for _, testCase := range RotationTestCases {
 		m, width := parseMinimap(testCase.minimap)
 		fmt.Println(testCase.minimap, m, width)
@@ -112,4 +110,9 @@ func RunDay3() {
 		}
 
 	}
+}
+
+func RunDay3() {
+	part1()
+	part2()
 }
