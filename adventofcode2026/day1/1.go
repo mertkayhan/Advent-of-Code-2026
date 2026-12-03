@@ -1,4 +1,4 @@
-package adventofcode2026
+package day1
 
 import (
 	"container/heap"
